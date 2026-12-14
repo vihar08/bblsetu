@@ -1,0 +1,19 @@
+{
+  "_note": "All values in metres. Axes: +X east, +Y north, +Z up; origin = centre of the vimana at ground level. These are working estimates from published overall figures, NOT surveyed values: replace them with the measured plans before the final render.",
+  "court":   {"x_min": -75, "x_max": 165, "y_half": 60, "cloister_height": 6.5, "cloister_depth": 6},
+  "gopuram": {"x": 165, "base_w": 28, "base_d": 12, "base_h": 9, "tiers": 5, "tier_h": 3.6},
+  "vimana":  {"plinth_side": 33, "plinth_h": 2.5, "base_side": 30.2, "wall_h": 13.5,
+              "tiers": 13, "tier_h": 2.75, "top_side": 9.5,
+              "griva_h": 1.8, "dome_w": 7.8, "dome_h": 4.2, "finial_h": 3.75, "total_h": 61.0},
+  "niches":  {"per_face_per_storey": 5, "w": 1.6, "h": 3.4, "depth": 0.6, "storeys": 2},
+  "mandapas": [
+    {"name": "ardha", "x0": 15, "x1": 30, "w": 20, "h": 12},
+    {"name": "maha",  "x0": 30, "x1": 62, "w": 26, "h": 10},
+    {"name": "mukha", "x0": 62, "x1": 80, "w": 20, "h": 9}
+  ],
+  "stairs":  {"x0": 80, "run": 6, "w": 8, "rise": 2.5, "steps": 12},
+  "nandi":   {"cx": 104, "side": 11, "plinth_h": 1.5, "pillar_h": 5.2, "pillar_w": 0.65,
+              "bull_len": 6.0, "bull_h": 3.7},
+  "town":    {"radius": 420, "count": 900, "seed": 7},
+  "sun":     {"elevation_deg": 38, "azimuth_deg": 235, "_comment": "mid-afternoon, sun in the south-west"}
+}
