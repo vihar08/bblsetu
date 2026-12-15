@@ -118,7 +118,7 @@ def granite(name, base, dark, scale=1.0, rough=0.78, bump=0.35, photo=None):
     mix.inputs["Factor"].default_value = 0.35
     L.new(noise.outputs["Fac"], mix.inputs["A"]); L.new(vor.outputs["Distance"], mix.inputs["B"])
     ramp = N.new("ShaderNodeValToRGB")
-    ramp.color_ramp.elements[0].position = 0.3; ramp.color_ramp.elements[0].color = (*dark, 1)
+    ramp.color_ramp.elements[0].position = 0.25; ramp.color_ramp.elements[0].color = (*dark, 1)
     ramp.color_ramp.elements[1].position = 0.75; ramp.color_ramp.elements[1].color = (*base, 1)
     L.new(mix.outputs["Result"], ramp.inputs["Fac"])
     col = ramp.outputs["Color"]
@@ -147,13 +147,13 @@ def find_photo(prefix):
 
 
 MAT = {
-    "stone":   granite("granite_warm", (0.62, 0.50, 0.38), (0.36, 0.28, 0.21)),
-    "upper":   granite("granite_tower", (0.66, 0.53, 0.40), (0.40, 0.31, 0.23), scale=2.0),
-    "carved":  granite("granite_carved", (0.55, 0.44, 0.34), (0.22, 0.17, 0.13), scale=0.25, bump=0.9,
+    "stone":   granite("granite_warm", (0.36, 0.30, 0.24), (0.14, 0.12, 0.10)),
+    "upper":   granite("granite_tower", (0.40, 0.33, 0.26), (0.16, 0.13, 0.11), scale=2.0),
+    "carved":  granite("granite_carved", (0.31, 0.26, 0.21), (0.08, 0.07, 0.06), scale=0.25, bump=0.9,
                        photo=find_photo("niche_")),
-    "pavilion": granite("granite_pavilion", (0.58, 0.47, 0.36), (0.26, 0.20, 0.15), scale=0.3, bump=0.8,
+    "pavilion": granite("granite_pavilion", (0.33, 0.28, 0.22), (0.10, 0.08, 0.07), scale=0.3, bump=0.8,
                         photo=find_photo("pavilion_")),
-    "paving":  granite("paving", (0.55, 0.47, 0.38), (0.33, 0.28, 0.22), scale=3.0, rough=0.9, bump=0.2),
+    "paving":  granite("paving", (0.34, 0.30, 0.25), (0.15, 0.13, 0.11), scale=3.0, rough=0.9, bump=0.2),
     "town":    granite("town_plaster", (0.72, 0.66, 0.58), (0.45, 0.38, 0.32), scale=4.0, rough=0.9, bump=0.1),
     "roof":    granite("town_roof", (0.50, 0.27, 0.18), (0.30, 0.15, 0.10), scale=4.0, rough=0.85, bump=0.1),
     "gold":    None,
@@ -175,7 +175,7 @@ B.box("paving", (C["x_min"] + C["x_max"]) / 2, 0, -0.3, C["x_max"] - C["x_min"],
 land = bpy.data.meshes.new("land")
 land.from_pydata([(-900, -900, -0.35), (900, -900, -0.35), (900, 900, -0.35), (-900, 900, -0.35)], [], [(0, 1, 2, 3)])
 lob = bpy.data.objects.new("land", land); scene.collection.objects.link(lob)
-lm = granite("earth", (0.45, 0.36, 0.25), (0.25, 0.22, 0.14), scale=8.0, rough=0.95, bump=0.1)
+lm = granite("earth", (0.30, 0.24, 0.17), (0.14, 0.12, 0.08), scale=8.0, rough=0.95, bump=0.1)
 land.materials.append(lm)
 
 # cloister (enclosure) with pillared inner face

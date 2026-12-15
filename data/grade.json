@@ -2,15 +2,31 @@
   "_note": "Finishing parameters shared by metal/Finish.metal (final) and tools/finish_cpu.py (preview).",
   "shutter": 0.5,
   "blur_taps": 12,
-  "exposure": -0.45,
-  "white_balance": [1.04, 1.0, 0.93],
-  "haze_color": [0.78, 0.74, 0.66],
-  "haze_density": 0.0021,
+  "exposure": -0.85,
+  "white_balance": [
+    1.04,
+    1.0,
+    0.93
+  ],
+  "haze_color": [
+    0.7,
+    0.68,
+    0.64
+  ],
+  "haze_density": 0.0011,
   "haze_max_depth": 2500.0,
-  "haze_sky": 0.25,
-  "saturation": 1.08,
-  "shadow_tint": [0.97, 1.0, 1.04],
-  "highlight_tint": [1.04, 1.0, 0.94],
+  "haze_sky": 0.12,
+  "saturation": 1.15,
+  "shadow_tint": [
+    0.97,
+    1.0,
+    1.04
+  ],
+  "highlight_tint": [
+    1.04,
+    1.0,
+    0.94
+  ],
   "vignette": 0.22,
   "grain": 0.012
 }
